@@ -4,7 +4,7 @@ Android app for Catholic churches in India: Mass and Qurbana times for 140 churc
 
 ## Download
 
-**[Download the latest app (APK)](https://github.com/jaysonbarbosa37-bit/mass-times-india/releases/latest/download/MassTimesIndia.apk)**
+**[Download the latest app (APK)](https://github.com/jaysonbarbosa37-bit/mass-times-india/raw/main/MassTimesIndia.apk)**
 
 1. Open the link above on your Android phone.
 2. When the download finishes, tap it.
